@@ -85,9 +85,7 @@ Student records are stored in the browser's Local Storage.
 - Database Integration using MongoDB
 - Admin Profile and Settings
 
-## 🌐 Live Demo
-
-## 🌐 Live Demo
+## 🌐 Live Demo Link
 
 [🚀 Click Here to View Student Management System](https://daksh2005-cpu.github.io/student-management-system/)
 
