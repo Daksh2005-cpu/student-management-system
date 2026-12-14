@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">🎓</div>
+            <h2>Student<br>Management<br>System</h2>
+        </div>
+
+        <nav>
+            <a href="#" class="nav-link active">⌂ Dashboard</a>
+            <a href="#" class="nav-link">♟ Add Student</a>
+            <a href="#" class="nav-link">👥 View Students</a>
+            <a href="#" class="nav-link">📖 Manage Courses</a>
+            <a href="#" class="nav-link">⚙ Settings</a>
+            <a href="#" class="nav-link" id="logoutBtn">⇥ Logout</a>
+        </nav>
+
+        <div class="sidebar-bottom">📚</div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+            <button class="menu-btn" id="menuBtn">☰</button>
+
+            <input type="text" id="searchInput"
+                placeholder="Search students...">
+
+            <div class="admin">
+                <span>🔔</span>
+                <div class="admin-avatar">D</div>
+                <span>Admin ⌄</span>
+            </div>
+        </header>
+
+        <!-- Welcome -->
+        <section class="welcome">
+            <div>
+                <h1>Welcome Back, Admin!</h1>
+                <p>Manage your students, courses and more from here.</p>
+            </div>
+            <div class="welcome-icon">🎓</div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="stat-card blue">
+                <div class="stat-icon">👥</div>
+                <div>
+                    <h2 id="totalStudents">100</h2>
+                    <p>Total Students</p>
+                </div>
+            </div>
+
+            <div class="stat-card green">
+                <div class="stat-icon">📖</div>
+                <div>
+                    <h2>5</h2>
+                    <p>Total Courses</p>
+                </div>
+            </div>
+
+            <div class="stat-card orange">
+                <div class="stat-icon">✓</div>
+                <div>
+                    <h2>95</h2>
+                    <p>Present Today</p>
+                </div>
+            </div>
+
+            <div class="stat-card purple">
+                <div class="stat-icon">▦</div>
+                <div>
+                    <h2>5</h2>
+                    <p>New Enrollments</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Charts -->
+        <section class="charts">
+
+            <div class="chart-box">
+                <h2>📊 Students Overview</h2>
+
+                <div class="graph">
+                    <svg viewBox="0 0 600 190"
+                        preserveAspectRatio="none">
+
+                        <defs>
+                            <linearGradient id="areaColor"
+                                x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0%"
+                                    stop-color="#2477ff"
+                                    stop-opacity="0.25"/>
+                                <stop offset="100%"
+                                    stop-color="#2477ff"
+                                    stop-opacity="0.02"/>
+                            </linearGradient>
+                        </defs>
+
+                        <g class="grid-lines">
+                            <line x1="35" y1="20" x2="590" y2="20"/>
+                            <line x1="35" y1="60" x2="590" y2="60"/>
+                            <line x1="35" y1="100" x2="590" y2="100"/>
+                            <line x1="35" y1="140" x2="590" y2="140"/>
+                            <line x1="35" y1="180" x2="590" y2="180"/>
+                        </g>
+
+                        <polygon
+                            points="35,140 145,105 255,85 365,75 475,55 590,20 590,180 35,180"
+                            fill="url(#areaColor)"/>
+
+                        <polyline
+                            points="35,140 145,105 255,85 365,75 475,55 590,20"
+                            fill="none"
+                            stroke="#2477ff"
+                            stroke-width="3"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"/>
+
+                        <g fill="#2477ff">
+                            <circle cx="35" cy="140" r="5"/>
+                            <circle cx="145" cy="105" r="5"/>
+                            <circle cx="255" cy="85" r="5"/>
+                            <circle cx="365" cy="75" r="5"/>
+                            <circle cx="475" cy="55" r="5"/>
+                            <circle cx="590" cy="20" r="5"/>
+                        </g>
+                    </svg>
+                </div>
+
+                <div class="months">
+                    <span>Jan</span>
+                    <span>Feb</span>
+                    <span>Mar</span>
+                    <span>Apr</span>
+                    <span>May</span>
+                    <span>Jun</span>
+                </div>
+            </div>
+
+            <div class="chart-box courses">
+                <h2>⭐ Top Courses</h2>
+
+                <div class="course-content">
+                    <div class="donut">
+                        <span>35%</span>
+                    </div>
+
+                    <div class="legend">
+                        <p><i class="dot blue-dot"></i> Computer Science – 35%</p>
+                        <p><i class="dot green-dot"></i> Mathematics – 30%</p>
+                        <p><i class="dot orange-dot"></i> Physics – 20%</p>
+                        <p><i class="dot purple-dot"></i> Chemistry – 15%</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Recent Students -->
+        <section class="students-box">
+
+            <div class="table-heading">
+                <h2>👥 Recent Students</h2>
+                <button id="viewAllBtn">View All →</button>
+            </div>
+
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Roll No.</th>
+                            <th>Name</th>
+                            <th>Course</th>
+                            <th>Email</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+                        <tr>
+                            <td>STU001</td>
+                            <td>Daksh Mathur</td>
+                            <td>Computer Science</td>
+                            <td>daksh@example.com</td>
+                            <td><span class="status">Active</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>STU002</td>
+                            <td>Aarav Sharma</td>
+                            <td>Mathematics</td>
+                            <td>aarav@example.com</td>
+                            <td><span class="status">Active</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>STU003</td>
+                            <td>Diya Patel</td>
+                            <td>Physics</td>
+                            <td>diya@example.com</td>
+                            <td><span class="status">Active</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <footer>
+            © 2026 Student Management System. All Rights Reserved.
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
