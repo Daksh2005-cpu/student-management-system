@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Student - Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">🎓</div>
+            <h2>Student<br>Management<br>System</h2>
+        </div>
+
+        <nav>
+            <a href="index.html" class="nav-link">⌂ Dashboard</a>
+            <a href="add-student.html" class="nav-link active">♟ Add Student</a>
+            <a href="view-students.html" class="nav-link">👥 View Students</a>
+            <a href="manage-courses.html" class="nav-link">📖 Manage Courses</a>
+            <a href="settings.html" class="nav-link">⚙ Settings</a>
+            <a href="#" class="nav-link" id="logoutBtn">⇥ Logout</a>
+        </nav>
+
+        <div class="sidebar-bottom">📚</div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <button class="menu-btn" id="menuBtn">☰</button>
+
+            <h2>Add New Student</h2>
+
+            <div class="admin">
+                <span>🔔</span>
+                <div class="admin-avatar">D</div>
+                <span>Admin ⌄</span>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <h1>Register New Student</h1>
+                <p>Enter student details to add a new student.</p>
+            </div>
+            <div class="welcome-icon">🎓</div>
+        </section>
+
+        <!-- Student Form -->
+        <section class="students-box form-section">
+
+            <h2>📝 Student Information</h2>
+
+            <form id="studentForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" id="studentName"
+                            placeholder="Enter student name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Roll Number *</label>
+                        <input type="text" id="rollNumber"
+                            placeholder="Enter roll number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email Address *</label>
+                        <input type="email" id="studentEmail"
+                            placeholder="Enter email address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" id="studentPhone"
+                            placeholder="Enter phone number">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Course *</label>
+                        <select id="studentCourse" required>
+                            <option value="">Select Course</option>
+                            <option value="Computer Science">Computer Science</option>
+                            <option value="Mathematics">Mathematics</option>
+                            <option value="Physics">Physics</option>
+                            <option value="Chemistry">Chemistry</option>
+                            <option value="Information Technology">Information Technology</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Gender</label>
+                        <select id="studentGender">
+                            <option value="">Select Gender</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label>Address</label>
+                        <textarea id="studentAddress"
+                            placeholder="Enter student address"
+                            rows="4"></textarea>
+                    </div>
+
+                </div>
+
+                <div class="form-buttons">
+                    <button type="reset" class="reset-btn">
+                        Reset
+                    </button>
+
+                    <button type="submit" class="submit-btn">
+                        + Add Student
+                    </button>
+                </div>
+
+            </form>
+
+            <p id="formMessage"></p>
+
+        </section>
+
+        <footer>
+            © 2026 Student Management System. All Rights Reserved.
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
